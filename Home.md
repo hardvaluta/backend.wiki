@@ -15,7 +15,10 @@ Welcome to the backend wiki!
 ## Question
 * id
 * text
-* answers - [String]
+* answer_a
+* answer_b
+* answer_c
+* andser_d
 
 # Routes
 
