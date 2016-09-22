@@ -32,4 +32,4 @@ The backend can be accessed through philiplaine.com
 
 /game/{id} - Returns the game object with the corresponding id
 
-/questions/{id} - Returns the puzzle object with the corresponding id
+/question/{id} - Returns the puzzle object with the corresponding id
