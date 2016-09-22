@@ -19,14 +19,18 @@ The backend can be accessed through philiplaine.com
 
 ## Question
 * id
-* text
+* q_text
 * answer_a
 * answer_b
 * answer_c
-* andser_d
+* answer_d
+* correct_answer
+* difficulty
 
 # Routes
 
 /user/{id} - Returns the user object with the corresponding id
 
 /game/{id} - Returns the game object with the corresponding id
+
+/puzzles/{id}
