@@ -2,6 +2,8 @@ Welcome to the backend wiki!
 
 The backend can be accessed through philiplaine.com
 
+** NOTE HTTPS is not supported **
+
 # Model
 
 ## User
