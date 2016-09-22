@@ -19,12 +19,11 @@ The backend can be accessed through philiplaine.com
 
 ## Question
 * id
-* q_text
-* answer_a
+* text
+* answer_a - Always the correct answer
 * answer_b
 * answer_c
 * answer_d
-* correct_answer
 * difficulty
 
 # Routes
@@ -33,4 +32,4 @@ The backend can be accessed through philiplaine.com
 
 /game/{id} - Returns the game object with the corresponding id
 
-/sbuilder/questions/{id} - Returns the puzzle object with the corresponding id
+/questions/{id} - Returns the puzzle object with the corresponding id
