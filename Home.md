@@ -1,9 +1,5 @@
 Welcome to the backend wiki!
 
-The backend can be accessed through philiplaine.com
-
-** NOTE HTTPS is not supported **
-
 # Model
 
 ## User
@@ -27,6 +23,10 @@ The backend can be accessed through philiplaine.com
 * difficulty
 
 # Routes
+
+The backend can be accessed through philiplaine.com
+
+** NOTE HTTPS is not supported **
 
 /user/{id} - Returns the user object with the corresponding id
 
