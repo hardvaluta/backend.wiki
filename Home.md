@@ -10,6 +10,7 @@ The backend can be accessed through philiplaine.com
 * id
 * username
 * score
+* games
 
 ## Game
 * id
