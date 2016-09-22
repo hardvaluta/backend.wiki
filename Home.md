@@ -16,3 +16,8 @@ Welcome to the backend wiki!
 * id
 * text
 * answers - [String]
+
+# Routes
+
+/user/{id} - Returns the user object with the corresponding id
+/game/{id} - Returns the game object with the corresponding id
