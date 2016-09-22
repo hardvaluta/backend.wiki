@@ -33,4 +33,4 @@ The backend can be accessed through philiplaine.com
 
 /game/{id} - Returns the game object with the corresponding id
 
-/puzzles/{id} - Returns the puzzle object with the corresponding id
+/sbuilder/questions/{id} - Returns the puzzle object with the corresponding id
