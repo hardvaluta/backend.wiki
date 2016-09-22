@@ -20,4 +20,5 @@ Welcome to the backend wiki!
 # Routes
 
 /user/{id} - Returns the user object with the corresponding id
+
 /game/{id} - Returns the game object with the corresponding id
