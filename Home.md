@@ -20,7 +20,6 @@ Welcome to the backend wiki!
 * answer_b
 * answer_c
 * answer_d
-* difficulty
 
 # Routes
 
@@ -32,4 +31,4 @@ The backend can be accessed through philiplaine.com
 
 /game/{id} - Returns the game object with the corresponding id
 
-/question/{id} - Returns the puzzle object with the corresponding id
+/question/{difficulty}/{id} - Returns the puzzle object with the corresponding id
