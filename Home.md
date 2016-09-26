@@ -20,6 +20,7 @@ Welcome to the backend wiki!
 * answer_b
 * answer_c
 * answer_d
+* image_id
 
 # Routes
 
