@@ -31,7 +31,11 @@ The backend can be accessed through philiplaine.com
 
 /user/{id} - Returns the user object with the corresponding id
 
+/user/list - Lists all users
+
 /game/{id} - Returns the game object with the corresponding id
+
+/game/list - Lists all games
 
 /question/random - Returns the puzzle object with the corresponding difficulty and id
 - count: Amount of questions wanted
