@@ -33,6 +33,8 @@ The backend can be accessed through philiplaine.com
 
 /game/{id} - Returns the game object with the corresponding id
 
-/question/{difficulty}/{id} - Returns the puzzle object with the corresponding difficulty and id
+/question/random - Returns the puzzle object with the corresponding difficulty and id
+- count: Amount of questions wanted
+- difficulty: Difficulty to select from, value 1-100
 
 /image/{id} - Returns the image with the id.
