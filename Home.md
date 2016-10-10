@@ -15,7 +15,7 @@ Welcome to the backend wiki!
 
 ## Question
 * id
-* text
+* text EX: "Jag gillar att spela *"  *=saknat ord(correct answer)
 * answer_a - Always the correct answer
 * answer_b
 * answer_c
