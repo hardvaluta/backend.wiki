@@ -54,50 +54,52 @@ The backend can be accessed through philiplaine.com
 POST /user/create - Creates a new user
 - username
 - password
-\n
+<br/>
 
 POST /user/authenticate - Signs user in
 - username
 - password
+<br/>
 
+GET /user/{id} - Returns the user object with the corresponding id
+<br/>
 
-/user/{id} - Returns the user object with the corresponding id
+GET /user/all - Lists all users
+<br/>
 
-
-/user/all - Lists all users
-
-
-/user/{id}/challenge - Challenges a user
+POST /user/{id}/challenge - Challenges a user
 - context_id
 - type
+<br/>
 
+GET /game/{id} - Returns the game object with the corresponding id
+<br/>
 
-/game/{id} - Returns the game object with the corresponding id
-
-
-/game/list - Lists all the users games
+GET /game/list - Lists all the users games
 - context_id
+<br/>
 
-
-/game/{id}/accept - Accepts a challenge
+POST /game/{id}/accept - Accepts a challenge
 - context_id
+<br/>
 
-
-/game/{id}/decline - Declines a challenge
+POST /game/{id}/decline - Declines a challenge
 - context_id
+<br/>
 
+GET /game/{id}/rounds - Returns GameType objects related to the round
+<br/>
 
-/game/{id}/rounds - Returns GameType objects related to the round
-
-
-/game/{id}/progress - Reports progress on the round
+POST /game/{id}/progress - Reports progress on the round
 - correct
+<br/>
 
-/type/{id}
+GET /type/{id}
 - count
+<br/>
 
+GET /image/{id} - Returns the image with the id.
+<br/>
 
-/image/{id} - Returns the image with the id.
-
-
-/data/{id} - Returns an actual image file corresponding to the id
+GET /data/{id} - Returns an actual image file corresponding to the id
+<br/>
