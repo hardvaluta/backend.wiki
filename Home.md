@@ -75,7 +75,8 @@ The backend can be accessed through philiplaine.com
 /game/{id} - Returns the game object with the corresponding id
 
 
-/game/list - Lists all games
+/game/list - Lists all the users games
+- context_id
 
 
 /game/{id}/accept - Accepts a challenge
