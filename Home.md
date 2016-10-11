@@ -58,8 +58,7 @@ POST /user/create - Creates a new user
 
 POST /user/authenticate - Signs user in
 - username
-- password
-<br/>
+- password<br/>
 
 GET /user/{id} - Returns the user object with the corresponding id
 <br/>
