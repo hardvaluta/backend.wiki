@@ -51,12 +51,12 @@ The backend can be accessed through philiplaine.com
 
 # Routes
 
-/user/create - Creates a new user
+POST /user/create - Creates a new user
 - username
 - password
+\n
 
-
-/user/authenticate - Signs user in
+POST /user/authenticate - Signs user in
 - username
 - password
 
