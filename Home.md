@@ -64,7 +64,7 @@ The backend can be accessed through philiplaine.com
 /user/{id} - Returns the user object with the corresponding id
 
 
-/user/list - Lists all users
+/user/all - Lists all users
 
 
 /user/{id}/challenge - Challenges a user
