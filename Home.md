@@ -93,6 +93,9 @@ The backend can be accessed through philiplaine.com
 /game/{id}/progress - Reports progress on the round
 - correct
 
+/type/{id}
+- count
+
 
 /image/{id} - Returns the image with the id.
 
