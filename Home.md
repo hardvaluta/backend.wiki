@@ -1,5 +1,7 @@
 Welcome to the backend wiki!
 
+The backend can be accessed through philiplaine.com
+
 # Model
 
 ## User
@@ -36,8 +38,6 @@ Welcome to the backend wiki!
 * id
 
 # Routes
-
-The backend can be accessed through philiplaine.com
 
 /user/create - Creates a new user
 - username
