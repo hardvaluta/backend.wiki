@@ -24,7 +24,7 @@ The backend can be accessed through philiplaine.com
 * width
 * description
 
-## SentenceGame
+## Sentence - 1
 * id
 * text     [EX: "Jag gillar att spela *"  *=saknat ord(correct answer)]
 * answer_a - Always the correct answer
@@ -34,8 +34,20 @@ The backend can be accessed through philiplaine.com
 * image_id
 * difficulty
 
-## GameType2
+## Memory - 2
 * id
+* text_1
+* image_1
+* text_2
+* image_2
+* text_3
+* image_3
+* text_4
+* image_4
+* text_5
+* image_5
+* text_6
+* image_6
 
 # Routes
 
