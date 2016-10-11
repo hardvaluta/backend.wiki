@@ -67,9 +67,11 @@ The backend can be accessed through philiplaine.com
 
 
 /game/{id}/accept - Accepts a challenge
+- context_id
 
 
 /game/{id}/decline - Declines a challenge
+- context_id
 
 
 /game/{id}/rounds - Returns GameType objects related to the round
