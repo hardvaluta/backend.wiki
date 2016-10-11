@@ -24,7 +24,7 @@ The backend can be accessed through philiplaine.com
 * width
 * description
 
-## GameType1
+## SentenceGame
 * id
 * text     [EX: "Jag gillar att spela *"  *=saknat ord(correct answer)]
 * answer_a - Always the correct answer
