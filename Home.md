@@ -14,8 +14,7 @@ The backend can be accessed through philiplaine.com
 * player1
 * player2
 * type
-* declined
-* finished
+* state
 * rounds
 
 ## Image
